@@ -1,6 +1,6 @@
 In this article we look at the minimum tasks required to get an access token from Azure Active Directory (AD) and call the unified API. We use code from the [Office 365 PHP Connect sample using unified API](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect) to explain the main concepts that you have to implement in your app.
 
-![Office 365 PHP Connect sample screenshot](../../O365-PHP-Unified-API-Connect/images/web-screenshot.png)
+![Office 365 PHP Connect sample screenshot](../../images/web-screenshot.png)
 
 ## Overview
 
