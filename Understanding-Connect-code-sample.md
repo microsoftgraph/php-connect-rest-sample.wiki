@@ -117,9 +117,9 @@ Your PHP app can now use the session variable `access_token` to issue authentica
 <a name="request"/>
 ## Use the access token in a request to the unified API (preview)
 
-With an access token, your app can make authenticated requests to the unified API. Your app must provide the access code in the **Authorization** header of each request.
+With an access token, your app can make authenticated requests to the unified API. Your app must provide the access token in the **Authorization** header of each request.
 
-The Connect sample sends an email using the **sendMail** endpoint in the unified API. The code is in the [`MailManager.sendWelcomeMail`](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/blob/master/app/MailManager.php#L46) function. This is the code that shows how to send the access code in the Authorization header.
+The Connect sample sends an email using the **sendMail** endpoint in the unified API. The code is in the [`MailManager.sendWelcomeMail`](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/blob/master/app/MailManager.php#L46) function. This is the code that shows how to send the access token in the Authorization header.
 
 ```php
 // Send the email request to the sendmail endpoint, 
