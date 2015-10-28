@@ -19,7 +19,7 @@ Before you can start working with Office 365, you need to register your applicat
 
 See [Register your web server app with the Azure Management Portal](https://msdn.microsoft.com/office/office365/HowTo/add-common-consent-manually#bk_RegisterServerApp) for instructions, keep in mind the following details.
 
-* Specify a page in your PHP app as the **Sign-on URL** in step 6. In the case of the Connect sample, this page is [`Callback.php`](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/blob/master/app/Callback.php).
+* Specify a page in your PHP app as the **Sign-on URL** in step 6. In the case of the Connect sample, this page is [`callback.php`](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/blob/master/app/callback.php).
 * [Configure the **Delegated permissions**](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/wiki/Grant-permissions-to-the-Connect-application-in-Azure) that your app requires. The Connect sample requires **Send mail as signed-in user** permission.
 
 Take note of the following values in the **Configure** page of your Azure application.
@@ -54,7 +54,7 @@ exit();
 <a name="authcode"/>
 ## Receive an authorization code in your reply URL page
 
-After the user signs-in, the flow returns the browser to the reply URL in your app. Azure appends an authorization code to the query string. The Connect sample uses the [`Callback.php`](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/blob/master/app/Callback.php) page for this purpose.
+After the user signs-in, the flow returns the browser to the reply URL in your app. Azure appends an authorization code to the query string. The Connect sample uses the [`callback.php`](https://github.com/OfficeDev/O365-PHP-Unified-API-Connect/blob/master/app/callback.php) page for this purpose.
 
 The authorization code is provided in the `code` query string variable. The Connect sample saves the code to a session variable to use it later.
 
