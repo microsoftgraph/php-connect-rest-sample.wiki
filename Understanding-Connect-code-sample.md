@@ -1,6 +1,6 @@
 In this article we look at the minimum tasks required to get an access token from Azure Active Directory (AD) and call Microsoft Graph. We will explain the main concepts that you have to implement in your app.
 
-![Office 365 PHP Connect sample screenshot](https://raw.githubusercontent.com/OfficeDev/O365-PHP-Microsoft Graph-Connect/master/readme-images/O365-PHP-Microsoft Graph-Connect.png)
+![Office 365 PHP Connect sample screenshot](https://raw.githubusercontent.com/OfficeDev/O365-PHP-Microsoft-Graph-Connect/master/readme-images/O365-PHP-Microsoft-Graph-Connect.png)
 
 ## Overview
 
